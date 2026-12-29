@@ -1,0 +1,42 @@
+{
+  "name": "@szhmi/office-docs-spru",
+  "version": "0.1.0",
+  "description": "Creates and reads DOCX/PPTX straight from OOXML with the standard library only.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "docx",
+    "pptx",
+    "ooxml",
+    "office",
+    "документы",
+    "презентация",
+    "mcp",
+    "agent-skills",
+    "offline",
+    "russian"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/office-docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/office-docs.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "office-docs-spru": "skills/office-docs/scripts/office_docs.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/office-docs"
+}
